@@ -11,6 +11,7 @@ package com.university.lab.helloworld;
 public class Lab1_HelloWorld {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+    System.out.println("Hello, Software Construction!");
+System.out.println("My Java Environment is successfully configured.");
     }
 }
